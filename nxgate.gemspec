@@ -13,7 +13,7 @@ Gem::Specification.new do |spec|
                         "Suporta geracao de cobranças (cash-in), saques (cash-out), " \
                         "consulta de saldo, transacoes e webhooks. " \
                         "Inclui autenticacao OAuth2, assinatura HMAC e retentativas automaticas."
-  spec.homepage      = "https://github.com/nxgate/nxgate-ruby"
+  spec.homepage      = "https://github.com/nxgate/nxgate-sdk-ruby"
   spec.license       = "MIT"
 
   spec.required_ruby_version = ">= 3.0.0"
